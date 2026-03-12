@@ -19,7 +19,7 @@ It allows users to:
 ## Live App
 
 - Frontend: https://hrms-lite-alpha-ten.vercel.app
-- Backend API: https://hrms-lite-2-t4gr.onrender.com
+- Backend API: https://hrms-lite-2-t4gr.onrender.com/health (health check)
 - API Docs: https://hrms-lite-2-t4gr.onrender.com/docs
 
 ## Features
